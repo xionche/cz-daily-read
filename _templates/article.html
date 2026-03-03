@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}{{ article.title }} — CZ Daily Read{% endblock %}
+
+{% block content %}
+<a href="{{ root }}index.html" class="back-link">&larr; Back to all articles</a>
+
+<article>
+  <header class="article-header">
+    <h1 class="article-title">{{ article.title }}</h1>
+    <div class="article-meta">
+      <div class="authors">{{ article.authors | join(', ') }}</div>
+      <div>
+        <span class="journal-name">{{ article.journal }}</span> &mdash; {{ article.date }}
+      </div>
+      {% if article.doi %}
+      <div>DOI: <a href="https://doi.org/{{ article.doi }}" class="doi-link" target="_blank" rel="noopener">{{ article.doi }}</a></div>
+      {% endif %}
+    </div>
+    <div class="card-tags" style="margin-top: 0.75rem;">
+      {% for kw in article.keywords %}
+      <span class="tag">{{ kw }}</span>
+      {% endfor %}
+    </div>
+  </header>
+
+  <div class="article-body">
+    <h2>Background &amp; Scientific Question</h2>
+    <p>{{ article.background }}</p>
+
+    <h2>Method</h2>
+    <p>{{ article.method }}</p>
+
+    <h2>Conclusions</h2>
+    <p>{{ article.conclusions }}</p>
+
+    {% if article.figures %}
+    <h2>Key Figures</h2>
+    {% for fig in article.figures %}
+    <div class="figure-block">
+      <h3>Figure {{ fig.number }}</h3>
+      {% if fig.image %}
+      <div class="figure-image">
+        <img src="{{ root }}{{ fig.image }}" alt="Figure {{ fig.number }}">
+      </div>
+      {% endif %}
+      <p>{{ fig.description }}</p>
+    </div>
+    {% endfor %}
+    {% endif %}
+  </div>
+</article>
+{% endblock %}

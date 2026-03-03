@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}CZ Daily Read{% endblock %}</title>
+  <meta name="description" content="Daily research article summaries on critical zone science, near-surface geophysics, and hydrological modeling.">
+  <link rel="stylesheet" href="{{ root }}css/style.css">
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="{{ root }}index.html" class="nav-brand">CZ Daily Read</a>
+      <ul class="nav-links">
+        <li><a href="{{ root }}index.html"{% if active == 'home' %} class="active"{% endif %}>Home</a></li>
+        <li><a href="{{ root }}about.html"{% if active == 'about' %} class="active"{% endif %}>About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    &copy; {{ year }} CZ Daily Read &mdash; Critical Zone &middot; Geophysics &middot; Hydrology
+  </footer>
+</body>
+</html>

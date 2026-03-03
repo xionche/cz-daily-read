@@ -1,0 +1,29 @@
+{
+  "date": "2026-03-02",
+  "title": "Time-Lapse Electrical Resistivity Tomography Reveals Seasonal Hydrological Dynamics in a Weathered Critical Zone",
+  "authors": ["J. Smith", "A. Johnson", "M. Williams"],
+  "journal": "Water Resources Research",
+  "doi": "10.1029/2025WR000001",
+  "url": "https://doi.org/10.1029/2025WR000001",
+  "keywords": ["critical zone", "ERT", "hydrological modeling", "soil moisture"],
+  "background": "Understanding how water is stored and moves through weathered bedrock in the critical zone remains a key challenge. Traditional borehole-based measurements provide only point-scale observations, leaving gaps in our understanding of hillslope-scale moisture redistribution. This study asks: can time-lapse geophysical imaging, integrated with hydrological modeling, resolve seasonal water storage dynamics across the full depth of a weathered shale critical zone?",
+  "method": "The authors deployed a permanent ERT array along a 200 m hillslope transect at a critical zone observatory underlain by weathered shale. Monthly ERT surveys were collected over two years and inverted using a time-lapse difference inversion scheme. The resistivity changes were converted to volumetric water content using a site-specific petrophysical relationship calibrated with neutron probe data. A 2-D Richards equation-based hydrological model was set up for the same transect and jointly calibrated against both ERT-derived moisture fields and borehole water levels.",
+  "conclusions": "The coupled geophysical-hydrological approach captured seasonal wetting and drying patterns down to 15 m depth that neither method resolved alone. Spring snowmelt recharge was shown to penetrate through the fractured saprolite into the deeper weathered zone, with a 2–3 month lag relative to surface inputs. The integrated model reduced prediction uncertainty of subsurface storage by 40% compared to the hydrology-only model, demonstrating the value of geophysical constraints for critical zone hydrology.",
+  "figures": [
+    {
+      "number": 1,
+      "image": "images/2026-03-02-sample-fig1.png",
+      "description": "Study site map and borehole locations at the critical zone observatory, showing the ERT transect layout across the hillslope from ridge to valley. The geological cross-section reveals the depth to unweathered bedrock, with the saprolite thickness varying from 5 m at the ridge to 12 m in the valley."
+    },
+    {
+      "number": 3,
+      "image": "images/2026-03-02-sample-fig3.png",
+      "description": "Time-lapse ERT inversion results showing resistivity changes across four seasons. Low-resistivity anomalies (blue) correspond to zones of elevated moisture content during spring recharge, while high-resistivity zones (red) indicate drying during summer. The deep saprolite zone shows a delayed wetting signal arriving 2–3 months after peak snowmelt."
+    },
+    {
+      "number": 5,
+      "image": "images/2026-03-02-sample-fig5.png",
+      "description": "Comparison between modeled soil moisture profiles and ERT-derived moisture estimates at three depths (1 m, 5 m, 10 m). The coupled geophysical-hydrological approach (solid lines) outperforms the uncoupled model (dashed lines), especially in the fractured saprolite zone where the RMSE decreases from 0.08 to 0.03 m³/m³."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}CZ Daily Read — Article Summaries{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Daily Article Summaries</h1>
+<p class="page-subtitle">One paper a day on critical zone science, near-surface geophysics, and hydrological modeling.</p>
+
+<div class="article-list">
+  {% for article in articles %}
+  <div class="article-card">
+    <div class="card-meta">
+      <span class="card-date">{{ article.date }}</span>
+      <span>&middot;</span>
+      <span class="card-journal">{{ article.journal }}</span>
+    </div>
+    <h2 class="card-title">
+      <a href="articles/{{ article.slug }}.html">{{ article.title }}</a>
+    </h2>
+    <div class="card-tags">
+      {% for kw in article.keywords %}
+      <span class="tag">{{ kw }}</span>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

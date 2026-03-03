@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/fetch_rss.py --journal 3)",
+      "Bash(open /Users/xiongchen/Library/CloudStorage/OneDrive-UniversityofIowa/website/index.html)",
+      "Bash(python3 tools/build.py)"
+    ]
+  }
+}
